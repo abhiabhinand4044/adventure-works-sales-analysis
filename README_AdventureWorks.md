@@ -38,11 +38,6 @@ Sales performance analysis of Adventure Works, a motorcycle accessories company.
 
 ---
 
-## Dashboard Preview
-> Add screenshot of your Power BI dashboard here
-
----
-
 ## DAX Measures Used
 ```
 TotalRevenue
